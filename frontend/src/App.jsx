@@ -4,11 +4,7 @@ import {
   BrowserRouter, Routes, Route, Navigate,
   NavLink, useNavigate
 } from "react-router-dom";
-import {
-  LayoutDashboard, ClipboardList, Code2,
-  ChartNoAxesCombined, BookOpen, Bot, LogOut,
-  GraduationCap
-} from "lucide-react";
+
 
 import Dashboard from "./pages/Dashboard";
 import Assessments from "./pages/Assessments";
@@ -18,6 +14,19 @@ import Recommendations from "./pages/Recommendations";
 import Tutor from "./pages/Tutor";
 import Login from "./pages/Login";
 
+import {
+  LayoutDashboard,
+  ClipboardList,
+  Code2,
+  ChartNoAxesCombined,
+  BookOpen,
+  Bot,
+  LogOut,
+  GraduationCap,
+  FileText
+} from "lucide-react";
+
+import StudyChat from "./pages/StudyChat";
 const navigation = [
   ["/", "Dashboard", LayoutDashboard],
   ["/assessments", "Assessments", ClipboardList],
@@ -25,6 +34,7 @@ const navigation = [
   ["/analytics", "Analytics", ChartNoAxesCombined],
   ["/recommendations", "Learning Plan", BookOpen],
   ["/tutor", "AI Tutor", Bot],
+  ["/study-chat", "PDF Study Chat", FileText],
 ];
 
 function Layout({ children }) {
@@ -103,6 +113,7 @@ function ProtectedLayout() {
         <Route path="/analytics" element={<Analytics />} />
         <Route path="/recommendations" element={<Recommendations />} />
         <Route path="/tutor" element={<Tutor />} />
+        <Route path="/study-chat" element={<StudyChat />} />
       </Routes></Layout>
     : <Navigate to="/login" replace />;
 }

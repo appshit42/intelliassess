@@ -6,8 +6,7 @@ from sqlalchemy import text
 from app.database import Base, engine
 from app.models import models
 from app.core.config import settings
-from app.api import auth, assessments, submissions, learning
-
+from app.api import auth, assessments, submissions, learning, documents
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     with engine.begin() as connection:
@@ -36,6 +35,7 @@ app.include_router(auth.router)
 app.include_router(assessments.router)
 app.include_router(submissions.router)
 app.include_router(learning.router)
+app.include_router(documents.router)
 
 @app.get("/")
 def home():
@@ -48,3 +48,5 @@ def home():
 @app.get("/health")
 def health():
     return {"status": "healthy"}
+
+

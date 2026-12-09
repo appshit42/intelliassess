@@ -23,6 +23,8 @@ dist-ssr
 *.sln
 *.sw?
 .env
-venv/
-__pycache__/
+.env.*
+!.env.example
+**/__pycache__/
+*.pyc
 node_modules/
