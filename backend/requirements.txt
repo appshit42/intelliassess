@@ -1,4 +1,3 @@
-
 fastapi
 uvicorn[standard]
 sqlalchemy
@@ -9,9 +8,8 @@ python-jose[cryptography]
 passlib[bcrypt]
 email-validator
 python-multipart
-openai
+google-genai
 langgraph
 langchain-core
 httpx
 PyMuPDF==1.26.7
-openai

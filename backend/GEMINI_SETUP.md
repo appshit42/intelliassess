@@ -1,0 +1,1 @@
+- [ ] Configure `GEMINI_API_KEY` in `backend/.env` before using AI features.
